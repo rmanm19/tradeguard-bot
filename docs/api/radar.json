@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:06:13Z",
+  "generated_at": "2026-11-29T01:44:56Z",
   "live": true,
   "source": "TradeGuard — public funding & open-interest feed",
   "homepage": "https://t.me/tradeguard1",
@@ -10,52 +10,52 @@
   },
   "funding": [
     {
-      "symbol": "WIF",
-      "funding_pct_8h": -0.0161,
-      "apr_pct": -17.6,
-      "oi_usd_m": 2.4
-    },
-    {
-      "symbol": "BTC",
-      "funding_pct_8h": -0.0138,
-      "apr_pct": -15.1,
-      "oi_usd_m": 2185.63
-    },
-    {
       "symbol": "XRP",
-      "funding_pct_8h": -0.0112,
-      "apr_pct": -12.3,
-      "oi_usd_m": 58.76
-    },
-    {
-      "symbol": "SOL",
-      "funding_pct_8h": 0.01,
-      "apr_pct": 10.9,
-      "oi_usd_m": 289.25
-    },
-    {
-      "symbol": "ETH",
-      "funding_pct_8h": 0.0068,
-      "apr_pct": 7.4,
-      "oi_usd_m": 1032.16
+      "funding_pct_8h": -0.0183,
+      "apr_pct": -20.0,
+      "oi_usd_m": 58.93
     },
     {
       "symbol": "HYPE",
-      "funding_pct_8h": 0.0041,
-      "apr_pct": 4.4,
-      "oi_usd_m": 1153.79
+      "funding_pct_8h": -0.0149,
+      "apr_pct": -16.3,
+      "oi_usd_m": 1145.52
+    },
+    {
+      "symbol": "WIF",
+      "funding_pct_8h": -0.0121,
+      "apr_pct": -13.3,
+      "oi_usd_m": 2.32
     },
     {
       "symbol": "DOGE",
-      "funding_pct_8h": -0.0023,
-      "apr_pct": -2.5,
-      "oi_usd_m": 23.14
+      "funding_pct_8h": -0.0056,
+      "apr_pct": -6.1,
+      "oi_usd_m": 22.92
+    },
+    {
+      "symbol": "BTC",
+      "funding_pct_8h": -0.0051,
+      "apr_pct": -5.6,
+      "oi_usd_m": 2163.77
+    },
+    {
+      "symbol": "ETH",
+      "funding_pct_8h": 0.0045,
+      "apr_pct": 4.9,
+      "oi_usd_m": 1033.18
+    },
+    {
+      "symbol": "SOL",
+      "funding_pct_8h": 0.0019,
+      "apr_pct": 2.1,
+      "oi_usd_m": 293.59
     },
     {
       "symbol": "SUI",
-      "funding_pct_8h": 0.0007,
-      "apr_pct": 0.8,
-      "oi_usd_m": 15.48
+      "funding_pct_8h": -0.0015,
+      "apr_pct": -1.7,
+      "oi_usd_m": 15.59
     },
     {
       "symbol": "TON",
