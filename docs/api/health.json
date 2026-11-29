@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T18:49:04Z",
+  "checked_at": "2026-11-29T01:04:31Z",
   "ok": true,
   "problems": [],
   "bot": {
@@ -13,8 +13,8 @@
     "last_error": ""
   },
   "engine": {
-    "heartbeat_minutes": 42,
-    "generated_at": "2026-11-28T18:06:56Z"
+    "heartbeat_minutes": 58,
+    "generated_at": "2026-11-29T00:06:13Z"
   },
   "channel": {
     "id": "@tradeguard1",
