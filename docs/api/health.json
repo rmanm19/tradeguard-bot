@@ -1,24 +1,19 @@
 {
-  "checked_at": "2026-11-29T18:51:01Z",
-  "ok": true,
-  "problems": [],
-  "bot": {
-    "username": "TradeGuard1_bot",
-    "id": 9081476588,
-    "name": "TradeGuard 🛡 AI Prop & Whale Radar"
-  },
-  "queue": {
-    "pending": 0,
-    "webhook": "",
-    "last_error": ""
-  },
+  "checked_at": "2026-11-30T01:12:30Z",
+  "ok": false,
+  "problems": [
+    "getMe ناموفق: Bad Gateway"
+  ],
+  "bot": {},
+  "queue": {},
   "engine": {
-    "heartbeat_minutes": 42,
-    "generated_at": "2026-11-29T18:08:35Z"
+    "heartbeat_minutes": 61,
+    "generated_at": "2026-11-30T00:11:00Z"
   },
   "channel": {
     "id": "@tradeguard1",
-    "members": 2
+    "members": null,
+    "error": "Bad Gateway"
   },
   "counters": {
     "users_total": 0,
