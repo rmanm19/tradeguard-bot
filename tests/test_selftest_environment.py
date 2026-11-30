@@ -23,6 +23,7 @@ class OfflineSelftestEnvironmentTest(unittest.TestCase):
                     text=True, timeout=60,
                 )
                 self.assertEqual(result.returncode, 0, result.stdout[-8000:])
+                self.assertNotIn("::error title=بدون توکن", result.stdout)
 
 
 if __name__ == "__main__":

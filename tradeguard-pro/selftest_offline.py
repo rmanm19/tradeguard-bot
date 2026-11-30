@@ -1061,11 +1061,19 @@ check("عنوان پیشنهادی کانال زیر سقف ۱۲۸ کاراکت�
 check("متن خوش‌آمد انگلیسی هیچ حرف فارسی ندارد",
       not _fa_re.search(_cp.TEXTS["en"]["welcome"]), _cp.TEXTS["en"]["welcome"][:60])
 import os as _os2  # noqa: E402
+from contextlib import redirect_stdout as _redirect_stdout  # noqa: E402
+from io import StringIO as _StringIO  # noqa: E402
 _saved_tok = _os2.environ.pop("BOT_TOKEN", None)
-_rc = _cp.main()
-if _saved_tok is not None:
-    _os2.environ["BOT_TOKEN"] = _saved_tok
+_cp_output = _StringIO()
+try:
+    # An expected error must not be interpreted as a real GitHub Actions annotation.
+    with _redirect_stdout(_cp_output):
+        _rc = _cp.main()
+finally:
+    if _saved_tok is not None:
+        _os2.environ["BOT_TOKEN"] = _saved_tok
 check("اسکریپت پروفایل بدون توکن خطا می‌دهد و کرش نمی‌کند", _rc == 2, str(_rc))
+check("پیام خطای مورد انتظار پروفایل ضبط شد", "::error" in _cp_output.getvalue())
 check("کد قفل‌شدن روی یوزرنیم در راهنما ذکر شده (Bot API نمی‌تواند عوض کند)",
       "یوزرنیم" in _cp.__doc__, _cp.__doc__[:60])
 
