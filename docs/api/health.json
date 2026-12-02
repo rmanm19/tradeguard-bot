@@ -1,7 +1,9 @@
 {
-  "checked_at": "2026-12-01T01:38:22Z",
-  "ok": true,
-  "problems": [],
+  "checked_at": "2026-12-02T02:02:14Z",
+  "ok": false,
+  "problems": [
+    "آخرین ضربان موتور 260 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
+  ],
   "bot": {
     "username": "TradeGuard1_bot",
     "id": 9081476588,
@@ -13,8 +15,8 @@
     "last_error": ""
   },
   "engine": {
-    "heartbeat_minutes": 40,
-    "generated_at": "2026-12-01T00:58:19Z"
+    "heartbeat_minutes": 260,
+    "generated_at": "2026-12-01T21:41:30Z"
   },
   "channel": {
     "id": "@tradeguard1",
