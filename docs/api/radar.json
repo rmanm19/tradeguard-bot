@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-03T18:56:45Z",
+  "generated_at": "2026-12-04T09:51:40Z",
   "live": true,
   "source": "TradeGuard — public funding & open-interest feed",
   "homepage": "https://t.me/tradeguard1",
   "disclaimer": "Informational data only. Not investment advice. No guarantees.",
   "fear_greed": {
-    "value": 13,
+    "value": 6,
     "label": "Extreme Fear"
   },
   "funding": [
     {
-      "symbol": "BTC",
-      "funding_pct_8h": 0.01,
-      "apr_pct": 10.9,
-      "oi_usd_m": 2254.05
+      "symbol": "HYPE",
+      "funding_pct_8h": 0.0123,
+      "apr_pct": 13.5,
+      "oi_usd_m": 1147.44
     },
     {
       "symbol": "ETH",
       "funding_pct_8h": 0.01,
       "apr_pct": 10.9,
-      "oi_usd_m": 1248.87
+      "oi_usd_m": 1187.65
     },
     {
       "symbol": "SOL",
       "funding_pct_8h": 0.01,
       "apr_pct": 10.9,
-      "oi_usd_m": 298.64
+      "oi_usd_m": 280.92
     },
     {
-      "symbol": "XRP",
+      "symbol": "DOGE",
       "funding_pct_8h": 0.01,
       "apr_pct": 10.9,
-      "oi_usd_m": 56.42
+      "oi_usd_m": 21.34
     },
     {
       "symbol": "WIF",
       "funding_pct_8h": 0.01,
       "apr_pct": 10.9,
-      "oi_usd_m": 1.95
+      "oi_usd_m": 2.11
     },
     {
-      "symbol": "HYPE",
-      "funding_pct_8h": 0.01,
-      "apr_pct": 10.9,
-      "oi_usd_m": 1187.52
+      "symbol": "BTC",
+      "funding_pct_8h": 0.0098,
+      "apr_pct": 10.8,
+      "oi_usd_m": 2383.84
+    },
+    {
+      "symbol": "XRP",
+      "funding_pct_8h": 0.0063,
+      "apr_pct": 6.9,
+      "oi_usd_m": 59.72
     },
     {
       "symbol": "SUI",
-      "funding_pct_8h": 0.0082,
-      "apr_pct": 8.9,
-      "oi_usd_m": 17.95
-    },
-    {
-      "symbol": "DOGE",
-      "funding_pct_8h": 0.0006,
-      "apr_pct": 0.7,
-      "oi_usd_m": 22.51
+      "funding_pct_8h": -0.0019,
+      "apr_pct": -2.1,
+      "oi_usd_m": 16.48
     },
     {
       "symbol": "TON",
