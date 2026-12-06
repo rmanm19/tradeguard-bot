@@ -72,6 +72,9 @@ jobs:
           fi
           exit "$code"
 
+      - name: بررسی استقلال سلف‌تست از تنظیمات دورهٔ رایگان
+        run: python3 -m unittest discover -s tests -p 'test_selftest_environment.py' -v
+
       # در صورت شکست، خروجی تست به‌صورت annotation منتشر می‌شود تا بدون
       # دانلود لاگ هم قابل خواندن باشد (بخش‌های ناموفق + انتهای خروجی).
       - name: سلف‌تست سرتاسری مینی‌اپ (jsdom)

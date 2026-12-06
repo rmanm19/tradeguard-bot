@@ -35,9 +35,11 @@ os.environ["PRO_STATUS_PATH"] = str(_STATUS_TMP)
 
 import bot  # noqa: E402  (بعد از تنظیم متغیرها import می‌شود)
 
-# در CI، FREE_MODE=1 از محیط می‌آید؛ تست باید از حالت پیش‌فرضِ خاموش شروع کند
-# تا مسیر پرداخت هم بررسی شود (بخش «۷ه» خودش روشن/خاموش می‌کند).
+# CI can supply both FREE_MODE and a past/future FREE_MODE_UNTIL. Isolate the
+# test baseline from both: section 7e enables free mode without an expiry,
+# while later sections explicitly test expiration and timed free mode.
 bot.FREE_MODE = False
+bot.FREE_MODE_UNTIL = 0
 
 # ⚠️ از همان اولین دستور، فید عمومی را به پوشهٔ موقت می‌بریم.
 # وگرنه آزمون `/price 500` (بخش ۷الف) با publish_plans فایل واقعیِ
@@ -1059,11 +1061,19 @@ check("عنوان پیشنهادی کانال زیر سقف ۱۲۸ کاراکت�
 check("متن خوش‌آمد انگلیسی هیچ حرف فارسی ندارد",
       not _fa_re.search(_cp.TEXTS["en"]["welcome"]), _cp.TEXTS["en"]["welcome"][:60])
 import os as _os2  # noqa: E402
+from contextlib import redirect_stdout as _redirect_stdout  # noqa: E402
+from io import StringIO as _StringIO  # noqa: E402
 _saved_tok = _os2.environ.pop("BOT_TOKEN", None)
-_rc = _cp.main()
-if _saved_tok is not None:
-    _os2.environ["BOT_TOKEN"] = _saved_tok
+_cp_output = _StringIO()
+try:
+    # An expected error must not be interpreted as a real GitHub Actions annotation.
+    with _redirect_stdout(_cp_output):
+        _rc = _cp.main()
+finally:
+    if _saved_tok is not None:
+        _os2.environ["BOT_TOKEN"] = _saved_tok
 check("اسکریپت پروفایل بدون توکن خطا می‌دهد و کرش نمی‌کند", _rc == 2, str(_rc))
+check("پیام خطای مورد انتظار پروفایل ضبط شد", "::error" in _cp_output.getvalue())
 check("کد قفل‌شدن روی یوزرنیم در راهنما ذکر شده (Bot API نمی‌تواند عوض کند)",
       "یوزرنیم" in _cp.__doc__, _cp.__doc__[:60])
 
