@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:58:16Z",
+  "generated_at": "2026-12-09T14:14:29Z",
   "live": true,
   "source": "TradeGuard — public funding & open-interest feed",
   "homepage": "https://t.me/tradeguard1",
@@ -10,52 +10,52 @@
   },
   "funding": [
     {
-      "symbol": "HYPE",
-      "funding_pct_8h": 0.01,
-      "apr_pct": 10.9,
-      "oi_usd_m": 1109.36
-    },
-    {
       "symbol": "XRP",
-      "funding_pct_8h": -0.0083,
-      "apr_pct": -9.1,
-      "oi_usd_m": 57.4
-    },
-    {
-      "symbol": "BTC",
-      "funding_pct_8h": 0.0065,
-      "apr_pct": 7.1,
-      "oi_usd_m": 2217.64
-    },
-    {
-      "symbol": "WIF",
-      "funding_pct_8h": 0.0062,
-      "apr_pct": 6.8,
-      "oi_usd_m": 1.82
-    },
-    {
-      "symbol": "SOL",
-      "funding_pct_8h": 0.0033,
-      "apr_pct": 3.7,
-      "oi_usd_m": 251.48
+      "funding_pct_8h": -0.0153,
+      "apr_pct": -16.7,
+      "oi_usd_m": 56.56
     },
     {
       "symbol": "SUI",
-      "funding_pct_8h": -0.0026,
-      "apr_pct": -2.9,
-      "oi_usd_m": 12.9
+      "funding_pct_8h": 0.01,
+      "apr_pct": 10.9,
+      "oi_usd_m": 13.63
+    },
+    {
+      "symbol": "WIF",
+      "funding_pct_8h": 0.01,
+      "apr_pct": 10.9,
+      "oi_usd_m": 1.74
+    },
+    {
+      "symbol": "HYPE",
+      "funding_pct_8h": 0.01,
+      "apr_pct": 10.9,
+      "oi_usd_m": 1183.15
+    },
+    {
+      "symbol": "SOL",
+      "funding_pct_8h": -0.004,
+      "apr_pct": -4.4,
+      "oi_usd_m": 258.92
     },
     {
       "symbol": "DOGE",
-      "funding_pct_8h": 0.001,
-      "apr_pct": 1.1,
-      "oi_usd_m": 18.72
+      "funding_pct_8h": -0.003,
+      "apr_pct": -3.3,
+      "oi_usd_m": 19.84
+    },
+    {
+      "symbol": "BTC",
+      "funding_pct_8h": 0.0023,
+      "apr_pct": 2.5,
+      "oi_usd_m": 2231.92
     },
     {
       "symbol": "ETH",
-      "funding_pct_8h": -0.0001,
-      "apr_pct": -0.1,
-      "oi_usd_m": 1076.81
+      "funding_pct_8h": 0.0019,
+      "apr_pct": 2.0,
+      "oi_usd_m": 1102.37
     },
     {
       "symbol": "TON",
