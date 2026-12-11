@@ -1,22 +1,18 @@
 {
-  "checked_at": "2026-12-10T14:16:21Z",
+  "checked_at": "2026-12-11T09:06:40Z",
   "ok": false,
   "problems": [
-    "آخرین ضربان موتور 548 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
+    "آخرین ضربان موتور 719 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
   ],
   "bot": {
     "username": "TradeGuard1_bot",
     "id": 9081476588,
     "name": "TradeGuard 🛡 AI Prop & Whale Radar"
   },
-  "queue": {
-    "pending": 0,
-    "webhook": "",
-    "last_error": ""
-  },
+  "queue": {},
   "engine": {
-    "heartbeat_minutes": 548,
-    "generated_at": "2026-12-10T05:07:56Z"
+    "heartbeat_minutes": 719,
+    "generated_at": "2026-12-10T21:06:44Z"
   },
   "channel": {
     "id": "@tradeguard1",
