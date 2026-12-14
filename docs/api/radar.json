@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-13T23:57:08Z",
+  "generated_at": "2026-12-14T11:59:33Z",
   "live": true,
   "source": "TradeGuard — public funding & open-interest feed",
   "homepage": "https://t.me/tradeguard1",
   "disclaimer": "Informational data only. Not investment advice. No guarantees.",
   "fear_greed": {
-    "value": 7,
+    "value": 6,
     "label": "Extreme Fear"
   },
   "funding": [
     {
-      "symbol": "HYPE",
-      "funding_pct_8h": 0.01,
-      "apr_pct": 10.9,
-      "oi_usd_m": 1138.94
-    },
-    {
-      "symbol": "SUI",
-      "funding_pct_8h": 0.009,
-      "apr_pct": 9.8,
-      "oi_usd_m": 12.77
-    },
-    {
       "symbol": "XRP",
-      "funding_pct_8h": -0.0082,
-      "apr_pct": -9.0,
-      "oi_usd_m": 71.04
+      "funding_pct_8h": -0.017,
+      "apr_pct": -18.6,
+      "oi_usd_m": 69.92
     },
     {
       "symbol": "BTC",
-      "funding_pct_8h": 0.0058,
-      "apr_pct": 6.3,
-      "oi_usd_m": 2043.31
-    },
-    {
-      "symbol": "DOGE",
-      "funding_pct_8h": -0.0046,
-      "apr_pct": -5.0,
-      "oi_usd_m": 17.77
-    },
-    {
-      "symbol": "SOL",
-      "funding_pct_8h": 0.0039,
-      "apr_pct": 4.2,
-      "oi_usd_m": 266.32
+      "funding_pct_8h": 0.01,
+      "apr_pct": 10.9,
+      "oi_usd_m": 2124.84
     },
     {
       "symbol": "WIF",
-      "funding_pct_8h": 0.0037,
-      "apr_pct": 4.1,
-      "oi_usd_m": 1.66
+      "funding_pct_8h": 0.01,
+      "apr_pct": 10.9,
+      "oi_usd_m": 1.61
+    },
+    {
+      "symbol": "HYPE",
+      "funding_pct_8h": 0.01,
+      "apr_pct": 10.9,
+      "oi_usd_m": 1149.42
     },
     {
       "symbol": "ETH",
-      "funding_pct_8h": 0.0,
-      "apr_pct": 0.0,
-      "oi_usd_m": 1110.77
+      "funding_pct_8h": 0.0083,
+      "apr_pct": 9.1,
+      "oi_usd_m": 1125.8
+    },
+    {
+      "symbol": "SUI",
+      "funding_pct_8h": 0.0074,
+      "apr_pct": 8.2,
+      "oi_usd_m": 12.69
+    },
+    {
+      "symbol": "DOGE",
+      "funding_pct_8h": 0.0038,
+      "apr_pct": 4.1,
+      "oi_usd_m": 17.59
+    },
+    {
+      "symbol": "SOL",
+      "funding_pct_8h": 0.0011,
+      "apr_pct": 1.2,
+      "oi_usd_m": 259.59
     },
     {
       "symbol": "TON",
