@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-18T05:02:07Z",
+  "checked_at": "2026-12-18T12:29:11Z",
   "ok": false,
   "problems": [
-    "آخرین ضربان موتور 121 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
+    "آخرین ضربان موتور 154 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
   ],
   "bot": {
     "username": "TradeGuard1_bot",
@@ -15,12 +15,13 @@
     "last_error": ""
   },
   "engine": {
-    "heartbeat_minutes": 121,
-    "generated_at": "2026-12-18T03:00:48Z"
+    "heartbeat_minutes": 154,
+    "generated_at": "2026-12-18T09:54:12Z"
   },
   "channel": {
     "id": "@tradeguard1",
-    "members": 2
+    "members": null,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "counters": {
     "users_total": 0,
