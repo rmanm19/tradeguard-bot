@@ -1,22 +1,18 @@
 {
-  "checked_at": "2026-12-19T21:09:41Z",
+  "checked_at": "2026-12-20T04:44:05Z",
   "ok": false,
   "problems": [
-    "آخرین ضربان موتور 132 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
+    "getMe ناموفق: <urlopen error [Errno 104] Connection reset by peer>"
   ],
-  "bot": {
-    "username": "TradeGuard1_bot",
-    "id": 9081476588,
-    "name": "TradeGuard 🛡 AI Prop & Whale Radar"
-  },
+  "bot": {},
   "queue": {
     "pending": 0,
     "webhook": "",
     "last_error": ""
   },
   "engine": {
-    "heartbeat_minutes": 132,
-    "generated_at": "2026-12-19T18:57:23Z"
+    "heartbeat_minutes": 269,
+    "generated_at": "2026-12-20T00:14:49Z"
   },
   "channel": {
     "id": "@tradeguard1",
