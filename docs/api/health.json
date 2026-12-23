@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-23T05:48:32Z",
+  "checked_at": "2026-12-23T13:34:00Z",
   "ok": false,
   "problems": [
-    "آخرین ضربان موتور 296 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
+    "آخرین ضربان موتور 410 دقیقه پیش — قدیمی‌تر از ۹۰ دقیقه"
   ],
   "bot": {
     "username": "TradeGuard1_bot",
@@ -15,8 +15,8 @@
     "last_error": ""
   },
   "engine": {
-    "heartbeat_minutes": 296,
-    "generated_at": "2026-12-23T00:52:05Z"
+    "heartbeat_minutes": 410,
+    "generated_at": "2026-12-23T06:43:45Z"
   },
   "channel": {
     "id": "@tradeguard1",
@@ -26,6 +26,6 @@
     "users_total": 0,
     "join_rewards": 0,
     "active_pro": 0,
-    "channel_members_in_feed": null
+    "channel_members_in_feed": 2
   }
 }
