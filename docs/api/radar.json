@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-26T20:32:53Z",
+  "generated_at": "2026-12-27T00:13:13Z",
   "live": true,
   "source": "TradeGuard — public funding & open-interest feed",
   "homepage": "https://t.me/tradeguard1",
   "disclaimer": "Informational data only. Not investment advice. No guarantees.",
   "fear_greed": {
-    "value": 15,
+    "value": 16,
     "label": "Extreme Fear"
   },
   "funding": [
     {
+      "symbol": "SOL",
+      "funding_pct_8h": -0.0128,
+      "apr_pct": -14.0,
+      "oi_usd_m": 300.37
+    },
+    {
       "symbol": "BTC",
       "funding_pct_8h": 0.01,
       "apr_pct": 10.9,
-      "oi_usd_m": 2506.68
-    },
-    {
-      "symbol": "XRP",
-      "funding_pct_8h": 0.01,
-      "apr_pct": 10.9,
-      "oi_usd_m": 70.75
+      "oi_usd_m": 2547.57
     },
     {
       "symbol": "HYPE",
       "funding_pct_8h": 0.01,
       "apr_pct": 10.9,
-      "oi_usd_m": 1321.3
-    },
-    {
-      "symbol": "ETH",
-      "funding_pct_8h": 0.0091,
-      "apr_pct": 10.0,
-      "oi_usd_m": 1046.27
-    },
-    {
-      "symbol": "SUI",
-      "funding_pct_8h": -0.0084,
-      "apr_pct": -9.2,
-      "oi_usd_m": 12.84
+      "oi_usd_m": 1316.45
     },
     {
       "symbol": "WIF",
-      "funding_pct_8h": 0.0083,
-      "apr_pct": 9.0,
-      "oi_usd_m": 1.17
-    },
-    {
-      "symbol": "SOL",
-      "funding_pct_8h": 0.0048,
-      "apr_pct": 5.3,
-      "oi_usd_m": 295.75
+      "funding_pct_8h": 0.0094,
+      "apr_pct": 10.3,
+      "oi_usd_m": 1.18
     },
     {
       "symbol": "DOGE",
-      "funding_pct_8h": -0.0037,
-      "apr_pct": -4.1,
-      "oi_usd_m": 16.22
+      "funding_pct_8h": -0.0092,
+      "apr_pct": -10.1,
+      "oi_usd_m": 16.16
+    },
+    {
+      "symbol": "SUI",
+      "funding_pct_8h": -0.0076,
+      "apr_pct": -8.3,
+      "oi_usd_m": 12.89
+    },
+    {
+      "symbol": "XRP",
+      "funding_pct_8h": -0.0046,
+      "apr_pct": -5.1,
+      "oi_usd_m": 70.67
+    },
+    {
+      "symbol": "ETH",
+      "funding_pct_8h": -0.0001,
+      "apr_pct": -0.2,
+      "oi_usd_m": 1038.95
     },
     {
       "symbol": "TON",
